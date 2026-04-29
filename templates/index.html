@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINE Stock AI Bot Dashboard</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; color: #333; text-align: center; padding: 50px; }
+        .container { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); max-width: 600px; margin: auto; }
+        h1 { color: #00B900; } /* LINE Green */
+        p { font-size: 1.1em; }
+        .status { margin-top: 20px; padding: 15px; background: #e8f5e9; border-left: 5px solid #4caf50; border-radius: 5px; text-align: left; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>LINE Stock AI Bot 🚀</h1>
+        <p>您的 LINE 股價查詢機器人已經成功啟動！</p>
+        <div class="status">
+            <strong>系統狀態：</strong> 運行中 (Running)<br>
+            <strong>Webhook 網址結尾：</strong> <code>/callback</code>
+        </div>
+        <p style="margin-top: 30px; font-size: 0.9em; color: #666;">
+            請將此伺服器的 URL (若在本地端請使用 Ngrok) 填入 LINE Developers Console 的 Webhook URL 中。
+        </p>
+    </div>
+</body>
+</html>
